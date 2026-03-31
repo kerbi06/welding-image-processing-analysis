@@ -1,0 +1,19 @@
+# entorno virtual
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# sistema
+.DS_Store
+
+# opcional (si son muy pesados)
+videos/
+output/
+grayscale/
+blur/
+intensity_filtering/
+negative_blur/
+threshold_negative_blur/
+comparison/
